@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Hummingbird Canvas (Vanilla JS Demo) - C4U TECH</title>
+    <style>
+      :root {
+        --bg: #f7f8fa;
+        --ink: #0b0f17;
+        --muted: #4b596e;
+        --accent: #0891b2;
+        --danger: #dc2626;
+        --border: #d5dde7;
+      }
+      [data-theme="dark"] {
+        --bg: #06080d;
+        --ink: #f4f7fb;
+        --muted: #94a3b8;
+        --accent: #22d3ee;
+        --danger: #fb7185;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      .hero {
+        position: relative;
+        min-height: 460px;
+        border-bottom: 1px solid var(--border);
+        display: grid;
+        grid-template-columns: 7fr 5fr;
+        align-items: center;
+        padding: 48px;
+        overflow: hidden;
+      }
+      .copy { position: relative; z-index: 30; max-width: 560px; }
+      .stage { min-height: 360px; }
+      .touched { color: var(--danger); }
+      button {
+        padding: 10px 16px;
+        margin-right: 8px;
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero" id="bird-hero">
+      <div class="copy">
+        <p>CYBER HUMMINGBIRD CANVAS / C4U TECH (SAIFUZ ZAMAN)</p>
+        <h1>Watch Geometry <span id="target-word">React.</span></h1>
+        <button id="toggle-theme" type="button">Toggle Day / Night</button>
+        <button id="replay-bird" type="button">Replay Flight</button>
+      </div>
+      <div class="stage" id="bird-stage"></div>
+    </section>
+
+    <script src="./cyber-hummingbird.js"></script>
+    <script>
+      var currentTheme = 'light';
+      var word = document.getElementById('target-word');
+      var bird = window.createCyberHummingbird({
+        container: document.getElementById('bird-hero'),
+        stageEl: document.getElementById('bird-stage'),
+        targetEl: word,
+        theme: currentTheme,
+        onTargetTouch: function (active) {
+          word.classList.toggle('touched', active);
+        },
+      });
+      document.getElementById('toggle-theme').addEventListener('click', function () {
+        currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        bird.setTheme(currentTheme);
+      });
+      document.getElementById('replay-bird').addEventListener('click', function () {
+        bird.replay();
+      });
+    </script>
+  </body>
+</html>
