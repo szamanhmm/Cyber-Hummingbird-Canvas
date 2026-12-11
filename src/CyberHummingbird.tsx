@@ -1,8 +1,7 @@
 /**
  * Cyber Hummingbird Canvas - Procedural 38-Facet Low-Poly Bird & Branch Animation
- * Original Design & Code by C4U TECH (Saifuz Zaman) - https://c4utech.com
- * Live Production Demo: https://vulndrift.com
- * License: MIT (Please keep attribution to C4U TECH / Saifuz Zaman in copies)
+ * Copyright (c) 2026 C4U TECH (Saifuz Zaman) - https://c4utech.com
+ * Licensed under the MIT License. Keep this copyright notice in copies.
  */
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';

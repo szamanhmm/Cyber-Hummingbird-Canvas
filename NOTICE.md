@@ -7,9 +7,11 @@ perching branch topology, and vertex-wave interaction code created by:
 - **Studio:** C4U TECH (https://c4utech.com)
 - **Live Production Demo:** VulnDrift (https://vulndrift.com)
 
-## Required Credit When Copying
+## License & Credit
 
-Under the MIT License, please preserve the copyright header in source files
-and attribute:
+Under the [MIT License](./LICENSE), keep the copyright and permission notice
+intact in source copies (`LICENSE` or top-of-file source comments).
 
-`Design & Animation by C4U TECH (Saifuz Zaman) - https://c4utech.com`
+Public credit or a website backlink is not required, though mentioning
+`Design & Animation by C4U TECH (Saifuz Zaman) - https://c4utech.com` is always
+appreciated.

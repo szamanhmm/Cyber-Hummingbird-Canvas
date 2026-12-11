@@ -4,7 +4,7 @@ Procedural 38-facet low-poly wireframe hummingbird and multi-fork circuit branch
 
 **Zero Three.js. Zero WebGL. Zero heavy `.glb` asset downloads.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-vulndrift.com-0891b2?style=flat-square)](https://vulndrift.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0891b2?style=flat-square)](https://szamanhmm.github.io/Cyber-Hummingbird-Canvas/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f172a?style=flat-square)](./LICENSE)
 [![Author](https://img.shields.io/badge/Author-C4U_TECH_%C2%B7_Saifuz_Zaman-0891b2?style=flat-square)](https://c4utech.com)
 
@@ -15,7 +15,7 @@ Procedural 38-facet low-poly wireframe hummingbird and multi-fork circuit branch
 
 ---
 
-## Why Developers Star & Use This
+## Features
 
 - **30x+ lighter than Three.js + `.glb` models:** Single lightweight Canvas component with zero external runtime dependencies.
 - **Day Mode + Night Mode out of the box:** Curated light palette (deep slate + teal) and dark palette (ice cyan + sapphire) plus custom `palette` overrides.
@@ -115,7 +115,7 @@ Copy [`vanilla/cyber-hummingbird.js`](./vanilla/cyber-hummingbird.js) (see worki
 
 ```text
 assets/
-  preview-day.png              Day Mode production preview
+  demo.gif                     Day & Night animated preview
 src/
   CyberHummingbird.tsx         Standalone React + TypeScript component (0 external deps)
   App.tsx                      Interactive Day / Night demo playground
@@ -130,10 +130,8 @@ LICENSE                        MIT License (C4U TECH / Saifuz Zaman)
 
 ---
 
-## Attribution & License
+## License & Attribution
 
-Licensed under the [MIT License](./LICENSE). You are welcome to copy, customize, and ship this in personal or commercial projects. Please retain copyright attribution in source files and credit:
+Licensed under the [MIT License](./LICENSE). You are free to copy, customize, and ship this in personal or commercial projects—just keep the copyright and license header intact in the source file.
 
-**Design & Animation by C4U TECH (Saifuz Zaman)** - [c4utech.com](https://c4utech.com)
-
-If this saved you build time or upgraded your hero section, please leave a [Star on GitHub](https://github.com/szamanhmm/Cyber-Hummingbird-Canvas)!
+Public credit is not required, though a shoutout to [C4U TECH](https://c4utech.com) (Saifuz Zaman) is always appreciated. If this saved you build time or inspired your hero section, consider leaving a [Star on GitHub](https://github.com/szamanhmm/Cyber-Hummingbird-Canvas)!
