@@ -11,7 +11,7 @@ Procedural 38-facet low-poly wireframe hummingbird and multi-fork circuit branch
 > **See it live in production:** [vulndrift.com](https://vulndrift.com) (hero section, toggle Day/Night in the header).
 > Created by **Saifuz Zaman** at **C4U TECH** ([c4utech.com](https://c4utech.com)).
 
-![Cyber Hummingbird Canvas Day Mode Preview](./assets/preview-day.png)
+![Cyber Hummingbird Canvas animated demo](./assets/demo.gif)
 
 ---
 
